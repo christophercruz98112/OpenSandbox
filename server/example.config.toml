@@ -14,7 +14,7 @@
 
 # Example OpenSandbox configuration.
 # Copy this file to ~/.sandbox.toml or set SANDBOX_CONFIG_PATH to point at it.
-# Each top-level block mirrors the sections supported by src/config.py.
+# Each top-level block mirrors the sections supported by opensandbox_server/config.py.
 
 [server]
 # Lifecycle API host/port and logging settings
