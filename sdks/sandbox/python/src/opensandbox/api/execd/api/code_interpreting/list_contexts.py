@@ -23,12 +23,12 @@ from ... import errors
 from ...client import AuthenticatedClient, Client
 from ...models.code_context import CodeContext
 from ...models.error_response import ErrorResponse
-from ...types import UNSET, Response
+from ...types import UNSET, Response, Unset
 
 
 def _get_kwargs(
     *,
-    language: str,
+    language: str | Unset = UNSET,
 ) -> dict[str, Any]:
     params: dict[str, Any] = {}
 
@@ -88,7 +88,7 @@ def _build_response(
 def sync_detailed(
     *,
     client: AuthenticatedClient | Client,
-    language: str,
+    language: str | Unset = UNSET,
 ) -> Response[ErrorResponse | list[CodeContext]]:
     """List active code execution contexts
 
@@ -96,7 +96,7 @@ def sync_detailed(
     If `language` is provided, only contexts under that language/runtime are returned.
 
     Args:
-        language (str):
+        language (str | Unset):
 
     Raises:
         errors.UnexpectedStatus: If the server returns an undocumented status code and Client.raise_on_unexpected_status is True.
@@ -120,7 +120,7 @@ def sync_detailed(
 def sync(
     *,
     client: AuthenticatedClient | Client,
-    language: str,
+    language: str | Unset = UNSET,
 ) -> ErrorResponse | list[CodeContext] | None:
     """List active code execution contexts
 
@@ -128,7 +128,7 @@ def sync(
     If `language` is provided, only contexts under that language/runtime are returned.
 
     Args:
-        language (str):
+        language (str | Unset):
 
     Raises:
         errors.UnexpectedStatus: If the server returns an undocumented status code and Client.raise_on_unexpected_status is True.
@@ -147,7 +147,7 @@ def sync(
 async def asyncio_detailed(
     *,
     client: AuthenticatedClient | Client,
-    language: str,
+    language: str | Unset = UNSET,
 ) -> Response[ErrorResponse | list[CodeContext]]:
     """List active code execution contexts
 
@@ -155,7 +155,7 @@ async def asyncio_detailed(
     If `language` is provided, only contexts under that language/runtime are returned.
 
     Args:
-        language (str):
+        language (str | Unset):
 
     Raises:
         errors.UnexpectedStatus: If the server returns an undocumented status code and Client.raise_on_unexpected_status is True.
@@ -177,7 +177,7 @@ async def asyncio_detailed(
 async def asyncio(
     *,
     client: AuthenticatedClient | Client,
-    language: str,
+    language: str | Unset = UNSET,
 ) -> ErrorResponse | list[CodeContext] | None:
     """List active code execution contexts
 
@@ -185,7 +185,7 @@ async def asyncio(
     If `language` is provided, only contexts under that language/runtime are returned.
 
     Args:
-        language (str):
+        language (str | Unset):
 
     Raises:
         errors.UnexpectedStatus: If the server returns an undocumented status code and Client.raise_on_unexpected_status is True.
