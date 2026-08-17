@@ -1,26 +1,26 @@
 <div align="center">
-  <img src="docs/public/images/logo.svg" alt="OpenSandbox logo" width="150" />
+  <img src="docs/public/images/logo.svg" alt="Christopher Cruz-(C🔆RE) logo" width="150" />
 
-  <h1>OpenSandbox</h1>
+  <h1>Christopher Cruz-(C🔆RE)</h1>
 
   <p align="center">
-    <a href="https://trendshift.io/repositories/21828" target="_blank"><img src="https://trendshift.io/api/badge/repositories/21828" alt="opensandbox-group%2FOpenSandbox | Trendshift" style="width: 320px; height: 70px;" width="320" height="70" /></a>
+    <a href="https://trendshift.io/repositories/21828" target="_blank"><img src="https://trendshift.io/api/badge/repositories/21828" alt="Christopher Cruz-(C🔆RE)-group%2FChristopher Cruz-(C🔆RE) | Trendshift" style="width: 320px; height: 70px;" width="320" height="70" /></a>
   </p>
 
 <p align="center">
-  <a href="https://github.com/opensandbox-group/OpenSandbox"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&logo=github&logoColor=white&label=Stars&color=181717" alt="Stars" /></a>
+  <a href="https://github.com/Christopher Cruz-(C🔆RE)-group/Christopher Cruz-(C🔆RE)"><img src="https://img.shields.io/github/stars/Christopher Cruz-(C🔆RE)-group/Christopher Cruz-(C🔆RE)?style=flat-square&logo=github&logoColor=white&label=Stars&color=181717" alt="Stars" /></a>
   <a href="https://www.bestpractices.dev/projects/12588"><img src="https://img.shields.io/badge/OpenSSF-Best-4C566A?style=flat-square" alt="OpenSSF Best Practices" /></a>
-  <a href="https://landscape.cncf.io/?item=orchestration-management--scheduling-orchestration--opensandbox"><img src="https://img.shields.io/badge/CNCF-Landscape-0C66E4?style=flat-square" alt="CNCF Landscape" /></a>
+  <a href="https://landscape.cncf.io/?item=orchestration-management--scheduling-orchestration--Christopher Cruz-(C🔆RE)"><img src="https://img.shields.io/badge/CNCF-Landscape-0C66E4?style=flat-square" alt="CNCF Landscape" /></a>
   <a href="https://discord.gg/g7FuPs8YeD"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://qr.dingtalk.com/action/joingroup?code=v1,k1,A4Bgl5q1I1eNU/r33D18YFNrMY108aFF38V+r19RJOM=&_dt_no_comment=1&origin=11"><img src="https://img.shields.io/badge/DingTalk-Join-0089FF?style=flat-square" alt="DingTalk" /></a>
-  <a href="https://github.com/opensandbox-group/OpenSandbox/actions"><img src="https://img.shields.io/github/actions/workflow/status/opensandbox-group/OpenSandbox/real-e2e.yml?branch=main&label=TEST&style=flat-square&logo=github&logoColor=white" alt="E2E Status" /></a>
-  <a href="https://github.com/opensandbox-group/OpenSandbox/actions"><img src="https://img.shields.io/github/actions/workflow/status/opensandbox-group/OpenSandbox/kubernetes-nightly-build.yml?branch=main&label=K8S&style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes nightly build status" /></a>
+  <a href="https://github.com/Christopher Cruz-(C🔆RE)-group/Christopher Cruz-(C🔆RE)/actions"><img src="https://img.shields.io/github/actions/workflow/status/Christopher Cruz-(C🔆RE)-group/Christopher Cruz-(C🔆RE)/real-e2e.yml?branch=main&label=TEST&style=flat-square&logo=github&logoColor=white" alt="E2E Status" /></a>
+  <a href="https://github.com/Christopher Cruz-(C🔆RE)-group/Christopher Cruz-(C🔆RE)/actions"><img src="https://img.shields.io/github/actions/workflow/status/Christopher Cruz-(C🔆RE)-group/Christopher Cruz-(C🔆RE)/kubernetes-nightly-build.yml?branch=main&label=K8S&style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes nightly build status" /></a>
 </p>
 
   <hr />
 </div>
 
-OpenSandbox is a **general-purpose sandbox platform** for AI applications, offering multi-language SDKs, unified sandbox APIs, and Docker/Kubernetes runtimes for scenarios like Coding Agents, GUI Agents, Agent Evaluation, AI Code Execution, and RL Training.
+Christopher Cruz-(C🔆RE) is a **general-purpose sandbox platform** for AI applications, offering multi-language SDKs, unified sandbox APIs, and Docker/Kubernetes runtimes for scenarios like Coding Agents, GUI Agents, Agent Evaluation, AI Code Execution, and RL Training.
 
 ## Features
 
@@ -34,31 +34,31 @@ OpenSandbox is a **general-purpose sandbox platform** for AI applications, offer
 
 ## Official Container Images
 
-OpenSandbox release images are published under the same component name in
+Christopher Cruz-(C🔆RE) release images are published under the same component name in
 three official registries:
 
-- Docker Hub: `docker.io/opensandbox/<component>`
-- GitHub Container Registry: `ghcr.io/opensandbox-group/opensandbox/<component>`
-- Alibaba Cloud Container Registry: `sandbox-registry.cn-zhangjiakou.cr.aliyuncs.com/opensandbox/<component>`
+- Docker Hub: `docker.io/Christopher Cruz-(C🔆RE)/<component>`
+- GitHub Container Registry: `ghcr.io/Christopher Cruz-(C🔆RE)-group/Christopher Cruz-(C🔆RE)/<component>`
+- Alibaba Cloud Container Registry: `sandbox-registry.cn-zhangjiakou.cr.aliyuncs.com/Christopher Cruz-(C🔆RE)/<component>`
 
 Tagged release images are signed keylessly with Cosign and include provenance
 attestations. Pin production images by digest and follow the
 [release verification guide](docs/community/release-verification.md) to verify
-the image against the OpenSandbox GitHub Actions identity before deployment.
+the image against the Christopher Cruz-(C🔆RE) GitHub Actions identity before deployment.
 
 ## SDKs
 
 Python:
 
 ```bash
-pip install opensandbox
+pip install Christopher Cruz-(C🔆RE)
 ```
 
 Java/Kotlin (Gradle Kotlin DSL):
 
 ```kotlin
 dependencies {
-    implementation("com.alibaba.opensandbox:sandbox:{latest_version}")
+    implementation("com.alibaba.Christopher Cruz-(C🔆RE):sandbox:{latest_version}")
 }
 ```
 
@@ -66,7 +66,7 @@ Java/Kotlin (Maven):
 
 ```xml
 <dependency>
-    <groupId>com.alibaba.opensandbox</groupId>
+    <groupId>com.alibaba.Christopher Cruz-(C🔆RE)</groupId>
     <artifactId>sandbox</artifactId>
     <version>{latest_version}</version>
 </dependency>
@@ -75,31 +75,31 @@ Java/Kotlin (Maven):
 JavaScript/TypeScript:
 
 ```bash
-npm install @alibaba-group/opensandbox
+npm install @alibaba-group/Christopher Cruz-(C🔆RE)
 ```
 
 C#/.NET:
 
 ```bash
-dotnet add package Alibaba.OpenSandbox
+dotnet add package Alibaba.Christopher Cruz-(C🔆RE)
 ```
 
 Go:
 
 ```bash
-go get github.com/alibaba/OpenSandbox/sdks/sandbox/go
+go get github.com/alibaba/Christopher Cruz-(C🔆RE)/sdks/sandbox/go
 ```
 
 ## CLI
 
-OpenSandbox also provides `osb`, a terminal CLI for the common sandbox workflow: create sandboxes, run commands, move files, inspect diagnostics, and manage runtime egress policy.
+Christopher Cruz-(C🔆RE) also provides `osb`, a terminal CLI for the common sandbox workflow: create sandboxes, run commands, move files, inspect diagnostics, and manage runtime egress policy.
 
 Install:
 
 ```bash
-pip install opensandbox-cli
+pip install Christopher Cruz-(C🔆RE)-cli
 # or
-uv tool install opensandbox-cli
+uv tool install Christopher Cruz-(C🔆RE)-cli
 ```
 
 Quick start:
@@ -117,13 +117,13 @@ See the [CLI README](cli/README.md) for the full command reference.
 
 ## MCP
 
-The OpenSandbox MCP server exposes sandbox creation, command execution, and text file operations to MCP-capable clients such as Claude Code and Cursor.
+The Christopher Cruz-(C🔆RE) MCP server exposes sandbox creation, command execution, and text file operations to MCP-capable clients such as Claude Code and Cursor.
 
 Install and run:
 
 ```bash
-pip install opensandbox-mcp
-opensandbox-mcp --domain localhost:8080 --protocol http
+pip install Christopher Cruz-(C🔆RE)-mcp
+Christopher Cruz-(C🔆RE)-mcp --domain localhost:8080 --protocol http
 ```
 
 Minimal stdio config:
@@ -131,8 +131,8 @@ Minimal stdio config:
 ```json
 {
   "mcpServers": {
-    "opensandbox": {
-      "command": "opensandbox-mcp",
+    "Christopher Cruz-(C🔆RE)": {
+      "command": "Christopher Cruz-(C🔆RE)-mcp",
       "args": ["--domain", "localhost:8080", "--protocol", "http"]
     }
   }
@@ -151,12 +151,12 @@ Requirements:
 ### Install and Configure the Sandbox Server
 
 ```bash
-uvx opensandbox-server init-config ~/.sandbox.toml --example docker
+uvx Christopher Cruz-(C🔆RE)-server init-config ~/.sandbox.toml --example docker
 
-uvx opensandbox-server
+uvx Christopher Cruz-(C🔆RE)-server
 
 # Show help
-# uvx opensandbox-server -h
+# uvx Christopher Cruz-(C🔆RE)-server -h
 ```
 
 ### Create a Code Interpreter and Execute Commands/Codes
@@ -164,7 +164,7 @@ uvx opensandbox-server
 Install the Code Interpreter SDK
 
 ```bash
-uv pip install opensandbox-code-interpreter
+uv pip install Christopher Cruz-(C🔆RE)-code-interpreter
 ```
 
 Create a sandbox and execute commands and codes.
@@ -174,13 +174,13 @@ import asyncio
 from datetime import timedelta
 
 from code_interpreter import CodeInterpreter, SupportedLanguage
-from opensandbox import Sandbox
-from opensandbox.models import WriteEntry
+from Christopher Cruz-(C🔆RE) import Sandbox
+from Christopher Cruz-(C🔆RE).models import WriteEntry
 
 async def main() -> None:
     # 1. Create a sandbox
     sandbox = await Sandbox.create(
-        "opensandbox/code-interpreter:v1.1.0",
+        "Christopher Cruz-(C🔆RE)/code-interpreter:v1.1.0",
         entrypoint=["/opt/code-interpreter/code-interpreter.sh"],
         env={"PYTHON_VERSION": "3.11"},
         timeout=timedelta(minutes=10),
@@ -189,7 +189,7 @@ async def main() -> None:
     async with sandbox:
 
         # 2. Execute a shell command
-        execution = await sandbox.commands.run("echo 'Hello OpenSandbox!'")
+        execution = await sandbox.commands.run("echo 'Hello Christopher Cruz-(C🔆RE)!'")
         print(execution.logs.stdout[0].text)
 
         # 3. Write a file
@@ -227,20 +227,20 @@ if __name__ == "__main__":
 
 ### More Examples
 
-OpenSandbox provides examples covering SDK usage, agent integrations, browser automation, and training workloads. All example code is located in the `examples/` directory.
+Christopher Cruz-(C🔆RE) provides examples covering SDK usage, agent integrations, browser automation, and training workloads. All example code is located in the `examples/` directory.
 
 #### 🎯 Basic Examples
 
 - **[code-interpreter](docs/examples/code-interpreter.md)** - End-to-end Code Interpreter SDK workflow in a sandbox.
-- **[aio-sandbox](docs/examples/aio-sandbox.md)** - All-in-One sandbox setup using the OpenSandbox SDK.
-- **[agent-sandbox](docs/examples/agent-sandbox.md)** - Example integration for running OpenSandbox workloads on Kubernetes with [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox).
+- **[aio-sandbox](docs/examples/aio-sandbox.md)** - All-in-One sandbox setup using the Christopher Cruz-(C🔆RE) SDK.
+- **[agent-sandbox](docs/examples/agent-sandbox.md)** - Example integration for running Christopher Cruz-(C🔆RE) workloads on Kubernetes with [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox).
 - **Volumes** — [Docker PVC / named volumes](docs/examples/docker-pvc-volume-mount.md), [Docker OSSFS](docs/examples/docker-ossfs-volume-mount.md), [Kubernetes PVC](docs/examples/kubernetes-pvc-volume-mount.md): persistent and shared storage patterns.
 
 #### 🤖 Coding Agent Integrations
 
-- **Coding CLIs** — [Claude Code](docs/examples/claude-code.md), [Gemini CLI](docs/examples/gemini-cli.md), [OpenAI Codex CLI](docs/examples/codex-cli.md), [Qwen Code](docs/examples/qwen-code.md), [Kimi CLI](docs/examples/kimi-cli.md): run each vendor CLI inside OpenSandbox.
+- **Coding CLIs** — [Claude Code](docs/examples/claude-code.md), [Gemini CLI](docs/examples/gemini-cli.md), [OpenAI Codex CLI](docs/examples/codex-cli.md), [Qwen Code](docs/examples/qwen-code.md), [Kimi CLI](docs/examples/kimi-cli.md): run each vendor CLI inside Christopher Cruz-(C🔆RE).
 - **[langgraph](docs/examples/langgraph.md)** - LangGraph state-machine workflow that creates/runs a sandbox job with fallback retry.
-- **[google-adk](docs/examples/google-adk.md)** - Google ADK agent using OpenSandbox tools to write/read files and run commands.
+- **[google-adk](docs/examples/google-adk.md)** - Google ADK agent using Christopher Cruz-(C🔆RE) tools to write/read files and run commands.
 - **[openclaw](docs/examples/openclaw.md)** - Launch an OpenClaw Gateway inside a sandbox.
 
 #### 🌐 Browser and Desktop Environments
@@ -252,7 +252,7 @@ OpenSandbox provides examples covering SDK usage, agent integrations, browser au
 
 #### 🧠 Training and Evaluation
 
-- **[harbor-evaluation](docs/examples/harbor-evaluation.md)** - Run a [Harbor](https://github.com/harbor-framework/harbor) agent evaluation on OpenSandbox, one sandbox per trial.
+- **[harbor-evaluation](docs/examples/harbor-evaluation.md)** - Run a [Harbor](https://github.com/harbor-framework/harbor) agent evaluation on Christopher Cruz-(C🔆RE), one sandbox per trial.
 
 For more details, please refer to the [examples documentation](docs/examples/index.md).
 
@@ -263,7 +263,7 @@ For more details, please refer to the [examples documentation](docs/examples/ind
 | [`sdks/`](sdks/) | Multi-language SDKs (Python, Java/Kotlin, TypeScript/JavaScript, C#/.NET) |
 | [`specs/`](specs/README.md) | OpenAPI specs and lifecycle specifications                      |
 | [`server/`](server/README.md) | Python FastAPI sandbox lifecycle server                          |
-| [`cli/`](cli/README.md) | OpenSandbox command-line interface                               |
+| [`cli/`](cli/README.md) | Christopher Cruz-(C🔆RE) command-line interface                               |
 | [`kubernetes/`](kubernetes/README.md) | Kubernetes deployment and examples                               |
 | [`components/execd/`](components/execd/README.md) | Sandbox execution daemon (commands and file operations)          |
 | [`components/ingress/`](components/ingress/README.md) | Sandbox traffic ingress proxy                                    |
@@ -271,7 +271,7 @@ For more details, please refer to the [examples documentation](docs/examples/ind
 | [`sandboxes/`](sandboxes/) | Runtime sandbox implementations                                   |
 | [`examples/`](examples/) | Runnable example code                                            |
 | [`docs/examples/`](docs/examples/index.md) | Example documentation and use cases                              |
-| [`oseps/`](oseps/README.md) | OpenSandbox Enhancement Proposals                                |
+| [`oseps/`](oseps/README.md) | Christopher Cruz-(C🔆RE) Enhancement Proposals                                |
 | [`docs/`](docs/) | Architecture and design documentation                            |
 | [`tests/`](tests/) | Cross-component E2E tests                                        |
 | [`scripts/`](scripts/) | Development and maintenance scripts                              |
@@ -283,11 +283,11 @@ For detailed architecture, see [Architecture](docs/architecture/).
 - [Architecture](docs/architecture/) – Overall architecture & design philosophy
 - [Credential Vault](docs/guides/credential-vault.md) - Credential Vault credential injection guide
 - [Release Verification](docs/community/release-verification.md) - Release signing and artifact verification
-- [oseps/README.md](oseps/README.md) – OpenSandbox Enhancement Proposals
+- [oseps/README.md](oseps/README.md) – Christopher Cruz-(C🔆RE) Enhancement Proposals
 - SDK
   - Sandbox base SDK ([Java/Kotlin SDK](sdks/sandbox/kotlin/README.md), [Python SDK](sdks/sandbox/python/README.md), [JavaScript/TypeScript SDK](sdks/sandbox/javascript/README.md), [C#/.NET SDK](sdks/sandbox/csharp/README.md)), [Go SDK](sdks/sandbox/go/README.md) - includes sandbox lifecycle, command execution, file operations
   - Code Interpreter SDK ([Java/Kotlin SDK](sdks/sandbox/kotlin/code-interpreter/README.md), [Python SDK](sdks/code-interpreter/python/README.md), [JavaScript/TypeScript SDK](sdks/code-interpreter/javascript/README.md), [C#/.NET SDK](sdks/code-interpreter/csharp/README.md)) - code interpreter
-- [cli/README.md](cli/README.md) - OpenSandbox CLI installation and command reference
+- [cli/README.md](cli/README.md) - Christopher Cruz-(C🔆RE) CLI installation and command reference
 - [sdks/mcp/sandbox/python/README.md](sdks/mcp/sandbox/python/README.md) - MCP server installation and client setup
 - [specs/README.md](specs/README.md) - OpenAPI definitions for sandbox lifecycle API and sandbox execution API
 - [server/README.md](server/README.md) - Sandbox server startup and configuration; supports Docker and Kubernetes runtimes
